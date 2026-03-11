@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class PassFailChecker {
+
+    public static void main(String[] args) {
+
+        // Creating scanner object for user input
+        Scanner input = new Scanner(System.in);
+
+        // Taking marks as input
+        System.out.print("Enter student marks: ");
+        int marks = input.nextInt();
+
+        // Boolean expression to check pass condition
+        boolean isPass = marks >= 50;
+
+        // Control flow using if-else
+        if (isPass) {
+            System.out.println("Student Passed");
+        } else {
+            System.out.println("Student Failed");
+        }
+    }
+}
